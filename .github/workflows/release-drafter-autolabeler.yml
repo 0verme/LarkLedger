@@ -28,6 +28,6 @@ jobs:
       pull-requests: write
     steps:
       - name: Apply Release Drafter labels
-        uses: release-drafter/release-drafter/autolabeler@v7
+        uses: release-drafter/release-drafter/autolabeler@v8
         with:
           config-name: release-drafter.yml
